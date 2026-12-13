@@ -1,0 +1,12 @@
+function doPost(e) {
+  var d = JSON.parse(e.postData.contents);
+  var safe = function (v) { return "'" + (v === undefined ? "" : v); };
+  SpreadsheetApp.getActiveSheet().appendRow([new Date(), safe(d.jenis), safe(d.nama), safe(d.status), safe(d.jumlah), safe(d.pesan)]);
+  return ContentService.createTextOutput("ok");
+}
+function doGet() {
+  var rows = SpreadsheetApp.getActiveSheet().getDataRange().getValues();
+  var list = rows.filter(function (r) { return r[1] === "ucapan"; })
+    .map(function (r) { return { nama: r[2], pesan: r[5] }; }).reverse();
+  return ContentService.createTextOutput(JSON.stringify(list)).setMimeType(ContentService.MimeType.JSON);
+}
