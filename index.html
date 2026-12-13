@@ -1,421 +1,49 @@
-
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Undangan Pernikahan Mrs & Mr</title>
-
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pernikahan Mrs &amp; Mr</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@600&display=swap" rel="stylesheet">
-
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:'Lora',serif;
- background:#f9f1ed;
- color:#704b48;
- text-align:center;
-}
-body.lock{overflow:hidden}
-section{
- padding:65px 20px;
- min-height:300px;
-}
-h1{
- font-family:'Great Vibes',cursive;
- font-size:55px;
- color:#a95e65;
-}
-h2{color:#a95e65}
-p{line-height:1.8}
-.cover{
- position:fixed;
- inset:0;
- z-index:1000;
- background:#ead5d0;
- display:flex;
- align-items:center;
- justify-content:center;
- transition:.8s;
-}
-.cover.hide{
- opacity:0;
- visibility:hidden;
- pointer-events:none;
-}
-.invite{
- padding:25px;
- max-width:380px;
- width:90%;
- background:#fffaf7;
- border-radius:180px 180px 20px 20px;
- box-shadow:0 5px 25px #0002;
-}
-.round{
- width:130px;
- height:130px;
- border-radius:50%;
- object-fit:cover;
-}
-.bow{width:110px}
-.btn{
- display:inline-block;
- border:0;
- padding:12px 22px;
- margin:8px;
- border-radius:25px;
- background:#b76d72;
- color:white;
- cursor:pointer;
- text-decoration:none;
- font-family:inherit;
-}
-.btn.alt{background:#89635f}
-.arch{
- width:220px;
- height:290px;
- object-fit:cover;
- border-radius:120px 120px 15px 15px;
-}
-.card{
- max-width:450px;
- margin:20px auto;
- padding:25px;
- background:#fffaf7;
- border-radius:18px;
- box-shadow:0 5px 20px #0001;
-}
-.arab{
- font-size:30px;
-}
-.count{
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:12px;
-}
-.count div{
- background:#fffaf7;
- padding:18px;
- border-radius:12px;
- min-width:75px;
-}
-.count b{
- display:block;
- font-size:25px;
-}
-.gal{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:12px;
- max-width:500px;
- margin:auto;
-}
-.gal img{
- width:100%;
- height:200px;
- object-fit:cover;
- border-radius:12px;
-}
-input,select,textarea{
- width:100%;
- padding:13px;
- margin:8px 0;
- border:1px solid #dfc5bf;
- border-radius:10px;
- font-family:inherit;
-}
-form{
- max-width:400px;
- margin:auto;
-}
-.reveal{
- opacity:0;
- transform:translateY(20px);
- transition:.8s;
-}
-.reveal.show{
- opacity:1;
- transform:translateY(0);
-}
-#music{
- position:fixed;
- bottom:20px;
- right:20px;
- z-index:999;
- border-radius:50%;
- width:50px;
- height:50px;
- font-size:22px;
-}
-[hidden]{display:none!important}
-</style>
-</head>
-
+<link rel="stylesheet" href="style.css"></head>
 <body class="lock">
+<div class="cover" id="cover"><div class="curtain l"></div><div class="curtain r"></div><div class="invite">
+<img class="round" src="foto/pengantin2.jpg" alt=""><p>Undangan Pernikahan</p><h1>Mrs &amp; Mr</h1><svg class="bow" viewBox="0 0 200 110" aria-hidden="true"><g fill="#c9606a" stroke="#8c3f49" stroke-width="2"><path d="M95 45C60 0 10 5 18 45S70 70 95 55Z"/><path d="M105 45C140 0 190 5 182 45S130 70 105 55Z"/><path d="M92 58L55 105L72 98L80 110L105 60Z"/><path d="M108 58L145 105L128 98L120 110L95 60Z"/><rect x="85" y="35" width="30" height="30" rx="10"/></g></svg>
+<p>Kepada Yth<br>Bapak/Ibu/Saudara/i<br><b id="guest">Tamu Undangan</b></p>
+<button class="btn" id="openBtn">Buka Undangan</button></div></div>
 
-<div class="cover" id="cover">
- <div class="invite">
-  <img class="round" src="foto/pengantin2.jpg" alt="Pengantin">
-  <p>Undangan Pernikahan</p>
-  <h1>Mrs &amp; Mr</h1>
+<section><p>The Wedding of</p><img class="arch" src="foto/pengantin2.jpg" alt="Pengantin"><h1>Mrs &amp; Mr</h1><p>Selasa, 29 Desember 2026</p></section>
 
-  <svg class="bow" viewBox="0 0 200 110">
-   <g fill="#c9606a">
-    <path d="M95 45C60 0 10 5 18 45S70 70 95 55Z"/>
-    <path d="M105 45C140 0 190 5 182 45S130 70 105 55Z"/>
-    <path d="M92 58L55 105L80 110L105 60Z"/>
-    <path d="M108 58L145 105L120 110L95 60Z"/>
-    <rect x="85" y="35" width="30" height="30" rx="10"/>
-   </g>
-  </svg>
+<section class="reveal"><p class="arab" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><p>Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang</p>
+<p style="margin:24px 0"><b>Assalamu'alaikum Warahmatullahi Wabarakatuh</b></p>
+<div class="card"><p><i>“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</i></p><p>QS. Ar-Rum: 21</p></div></section>
 
-  <p>Kepada Yth<br>Bapak/Ibu/Saudara/i<br>
-  <b id="guest">Tamu Undangan</b></p>
+<section class="reveal"><h2>Mempelai</h2>
+<div class="card"><h2>Mrs</h2><p>Putri dari<br><span id="ortuW"></span></p></div><h2>&amp;</h2>
+<div class="card"><h2>Mr</h2><p>Putra dari<br><span id="ortuP"></span></p></div></section>
 
-  <button class="btn" id="openBtn">Buka Undangan</button>
- </div>
-</div>
+<section class="reveal"><h2>Menuju Hari Bahagia</h2><div class="count"><div><b id="d">0</b>Hari</div><div><b id="h">0</b>Jam</div><div><b id="m">0</b>Menit</div><div><b id="s">0</b>Detik</div></div></section>
 
-<section>
- <p>The Wedding of</p>
- <img class="arch" src="foto/pengantin2.jpg" alt="Pengantin">
- <h1>Mrs &amp; Mr</h1>
- <p>Selasa, 29 Desember 2026</p>
-</section>
+<section class="reveal"><h2>Detail Acara</h2>
+<div class="card"><h2>Akad &amp; Resepsi</h2><p>Selasa, 29 Desember 2026<br>10.00 WIB – selesai<br><b>Resto Bakmie Bakor</b></p>
+<a class="btn" href="https://maps.app.goo.gl/5tk34N5CgKYARM328" target="_blank" rel="noopener">📍 Lihat Lokasi</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Mrs+%26+Mr&dates=20261229T030000Z/20261229T060000Z&location=Resto+Bakmie+Bakor">📅 Tambah ke Kalender</a></div></section>
 
-<section class="reveal">
- <p class="arab" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
- <p>Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang</p>
- <p><b>Assalamu'alaikum Warahmatullahi Wabarakatuh</b></p>
+<section class="reveal"><h2>Galeri</h2><div class="gal"><img src="foto/pengantin1.jpg" alt="Foto 1"><img src="foto/pengantin3.jpg" alt="Foto 2"><img src="foto/pengantin4.jpg" alt="Foto 3"><img src="foto/pengantin2.jpg" alt="Foto 4"></div></section>
 
- <div class="card">
-  <p><i>“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</i></p>
-  <p>QS. Ar-Rum: 21</p>
- </div>
-</section>
+<section class="reveal"><h2>Konfirmasi Kehadiran</h2><form id="rsvp">
+<input id="nama" placeholder="Nama Anda" required>
+<select id="hadir"><option>Hadir</option><option>Tidak Hadir</option></select>
+<input id="jumlah" type="number" min="1" max="10" value="1" aria-label="Jumlah tamu">
+<button class="btn">Kirim Konfirmasi</button></form><p id="info" role="status"></p></section>
 
-<section class="reveal">
- <h2>Mempelai</h2>
- <div class="card">
-  <h2>Mrs</h2>
-  <p>Putri dari<br><span id="ortuW">Nama Orang Tua Wanita</span></p>
- </div>
- <h2>&amp;</h2>
- <div class="card">
-  <h2>Mr</h2>
-  <p>Putra dari<br><span id="ortuP">Nama Orang Tua Pria</span></p>
- </div>
-</section>
+<section class="reveal"><h2>Ucapan &amp; Doa</h2><form id="wish">
+<input id="wn" placeholder="Nama" required><textarea id="wt" rows="3" placeholder="Tulis ucapan dan doa" required></textarea>
+<button class="btn">Kirim Doa</button></form><div id="list"></div></section>
 
-<section class="reveal">
- <h2>Menuju Hari Bahagia</h2>
- <div class="count">
-  <div><b id="d">0</b>Hari</div>
-  <div><b id="h">0</b>Jam</div>
-  <div><b id="m">0</b>Menit</div>
-  <div><b id="s">0</b>Detik</div>
- </div>
-</section>
+<section class="reveal"><h2>Tanda Kasih</h2><p>Terimakasih telah menambah semangat kegembiraan pernikahan kami dengan kehadiran dan hadiah indah Anda.</p>
+<button class="btn alt" id="rekBtn">Tampilkan Rekening</button>
+<div class="card" id="rek" hidden><p id="bank"></p><p><b id="no"></b></p><p id="an"></p><button class="btn" id="copy">Salin Nomor</button></div></section>
 
-<section class="reveal">
- <h2>Detail Acara</h2>
- <div class="card">
-  <h2>Akad &amp; Resepsi</h2>
-  <p>Selasa, 29 Desember 2026<br>
-  10.00 WIB – selesai<br>
-  <b>Resto Bakmie Bakor</b></p>
-
-  <a class="btn" href="https://maps.app.goo.gl/5tk34N5CgKYARM328" target="_blank" rel="noopener">📍 Lihat Lokasi</a>
-
-  <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Mrs+%26+Mr&dates=20261229T030000Z/20261229T060000Z&location=Resto+Bakmie+Bakor" target="_blank" rel="noopener">📅 Tambah Kalender</a>
- </div>
-</section>
-
-<section class="reveal">
- <h2>Galeri</h2>
- <div class="gal">
-  <img src="foto/pengantin1.jpg" alt="Foto 1">
-  <img src="foto/pengantin3.jpg" alt="Foto 2">
-  <img src="foto/pengantin4.jpg" alt="Foto 3">
-  <img src="foto/pengantin2.jpg" alt="Foto 4">
- </div>
-</section>
-
-<section class="reveal">
- <h2>Konfirmasi Kehadiran</h2>
- <form id="rsvp">
-  <input id="nama" placeholder="Nama Anda" required>
-  <select id="hadir">
-   <option>Hadir</option>
-   <option>Tidak Hadir</option>
-  </select>
-  <input id="jumlah" type="number" min="1" max="10" value="1" required>
-  <button class="btn">Kirim Konfirmasi</button>
- </form>
- <p id="info"></p>
-</section>
-
-<section class="reveal">
- <h2>Ucapan &amp; Doa</h2>
- <form id="wish">
-  <input id="wn" placeholder="Nama" required>
-  <textarea id="wt" rows="3" placeholder="Tulis ucapan dan doa" required></textarea>
-  <button class="btn">Kirim Doa</button>
- </form>
- <div id="list"></div>
-</section>
-
-<section class="reveal">
- <h2>Tanda Kasih</h2>
- <p>Terimakasih telah menambah semangat kegembiraan pernikahan kami dengan kehadiran dan hadiah indah Anda.</p>
-
- <button class="btn alt" id="rekBtn">Tampilkan Rekening</button>
-
- <div class="card" id="rek" hidden>
-  <p id="bank">Nama Bank</p>
-  <p><b id="no">0000000000</b></p>
-  <p id="an">Atas Nama</p>
-  <button class="btn" id="copy">Salin Nomor</button>
- </div>
-</section>
-
-<section class="reveal">
- <h2>Thanks</h2>
- <p>Merupakan suatu kebahagiaan bagi kami atas kehadiran Bapak/Ibu untuk memberikan doa restu.</p>
- <p><b>Wassalamu'alaikum Warahmatullahi Wabarakatuh</b></p>
- <p>Hormat kami yang mengundang</p>
- <h1>Mrs &amp; Mr</h1>
-</section>
-
-<audio id="bgMusic" loop preload="auto">
- <source src="music/Beautiful_in_White(1).mp3" type="audio/mpeg">
-</audio>
+<section class="reveal"><h2>Thanks</h2><p>Merupakan suatu kebahagiaan bagi kami atas kehadiran Bapak/Ibu untuk memberikan doa restu.</p>
+<p style="margin:22px 0"><b>Wassalamu'alaikum Warahmatullahi Wabarakatuh</b></p><p>Hormat kami yang mengundang</p><h1>Mrs &amp; Mr</h1></section>
 
 <button class="btn" id="music" aria-label="Putar atau jeda musik">♪</button>
-
-<script>
-const $ = id => document.getElementById(id);
-
-const music = $("bgMusic");
-
-async function playMusic(){
- try{
-  await music.play();
-  $("music").textContent = "♫";
- }catch(error){
-  console.log("Musik belum dapat diputar",error);
- }
-}
-
-$("openBtn").addEventListener("click",()=>{
- $("cover").classList.add("hide");
- document.body.classList.remove("lock");
- document.querySelectorAll(".reveal").forEach(el=>el.classList.add("show"));
- playMusic();
-});
-
-$("music").addEventListener("click",()=>{
- if(music.paused){
-  playMusic();
- }else{
-  music.pause();
-  $("music").textContent = "♪";
- }
-});
-
-// Nama tamu melalui URL ?to=Nama
-const guest = new URLSearchParams(location.search).get("to");
-if(guest) $("guest").textContent = guest;
-
-// Countdown
-const eventDate = new Date("2026-12-29T10:00:00+07:00").getTime();
-
-function countdown(){
- let distance = Math.max(0,eventDate-Date.now());
- $("d").textContent = Math.floor(distance/86400000);
- $("h").textContent = Math.floor(distance%86400000/3600000);
- $("m").textContent = Math.floor(distance%3600000/60000);
- $("s").textContent = Math.floor(distance%60000/1000);
-}
-countdown();
-setInterval(countdown,1000);
-
-// RSVP
-$("rsvp").addEventListener("submit",e=>{
- e.preventDefault();
-
- let data = JSON.parse(localStorage.getItem("wedding_rsvp")||"[]");
-
- data.push({
-  nama:$("nama").value,
-  hadir:$("hadir").value,
-  jumlah:$("jumlah").value
- });
-
- localStorage.setItem("wedding_rsvp",JSON.stringify(data));
-
- $("info").textContent="Terima kasih, konfirmasi berhasil disimpan.";
- $("rsvp").reset();
- $("jumlah").value=1;
-});
-
-// Ucapan
-function showWishes(){
- $("list").replaceChildren();
-
- let data=JSON.parse(localStorage.getItem("wedding_wishes")||"[]");
-
- data.forEach(item=>{
-  let card=document.createElement("div");
-  card.className="card";
-
-  let name=document.createElement("b");
-  name.textContent=item.nama;
-
-  let message=document.createElement("p");
-  message.textContent=item.pesan;
-
-  card.append(name,message);
-  $("list").append(card);
- });
-}
-
-$("wish").addEventListener("submit",e=>{
- e.preventDefault();
-
- let data=JSON.parse(localStorage.getItem("wedding_wishes")||"[]");
-
- data.unshift({
-  nama:$("wn").value,
-  pesan:$("wt").value
- });
-
- localStorage.setItem("wedding_wishes",JSON.stringify(data));
-
- $("wish").reset();
- showWishes();
-});
-
-showWishes();
-
-// Rekening
-$("rekBtn").addEventListener("click",()=>{
- $("rek").hidden=!$("rek").hidden;
- $("rekBtn").textContent=$("rek").hidden?"Tampilkan Rekening":"Sembunyikan Rekening";
-});
-
-// Salin rekening
-$("copy").addEventListener("click",async()=>{
- try{
-  await navigator.clipboard.writeText($("no").textContent.trim());
-  $("copy").textContent="Berhasil disalin";
- }catch(e){
-  alert("Silakan salin nomor rekening secara manual.");
- }
-});
-</script>
-
-</body>
-</html>
+<script src="script.js"></script></body></html>
